@@ -15,7 +15,8 @@ The CR will try and always maintain stacks of that and never cast Heal without a
 
 # Settings
 
-### TLDR Settings before i explain a little bit about those settings:
+### TLDR Settings 
+before i explain a little bit about those settings:
 
 _**General**_
 
