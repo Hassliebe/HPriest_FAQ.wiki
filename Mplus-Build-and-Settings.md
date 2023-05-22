@@ -4,7 +4,8 @@ In it's current state, holy is weak in M+ but not because we lack healing. Holy 
 
 # Build
 
-### Recommended build: BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQKkikkIii0IJBFA
+### Recommended build: 
+BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQKkikkIii0IJBFA
 
 ![M+ Build](https://i.imgur.com/iu81u8E.jpg)
 
