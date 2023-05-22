@@ -11,3 +11,5 @@ Recommended build: BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQ
 Key Talent and a must-have for the build is Lightweaver ![](https://i.imgur.com/vuWiOoI.png)
 
 The CR will try and always maintain stacks of that and never cast Heal without at least a stack of Lightweaver.
+
+# Settings
