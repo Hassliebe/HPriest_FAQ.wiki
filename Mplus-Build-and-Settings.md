@@ -37,6 +37,16 @@ Cooldowns are always up to you and your group so make sure you turn them on/off 
 
 ![](https://i.imgur.com/4zaBcG9.png)
 
+Important notes here: Lightweaver talent is automatically taken into account so we turn down Flash Heal since we basically never want to cast it without getting stacks from it.
+
+If we have a free proc, the CR also uses it to build stacks but it can't hurt to have that setting > 0.
+
+Heal is our bread and butter and the setting you're most likely tuning the most. Holy Priest in general works by using our spells early and often. So if you feel you fall behind in healing, turn up this.
+
+Important: Keep Serenity > Heal. The rotation *checks* serenity always first but if you keep it lower than Heal you might run into a situation where you start casting heal even though serenity is available and that should be avoided.
+
+Group heals here are still set up since if the conditions are met they are still worth using. 
+
 ### _**Damage**_
 
 ![](https://i.imgur.com/sWNGWqx.png)
