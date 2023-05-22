@@ -18,11 +18,11 @@ The CR will try and always maintain stacks of that and never cast Heal without a
 ### TLDR Settings 
 before i explain a little bit about those settings:
 
-_**General**_
+### _**General**_
 
 ![](https://i.imgur.com/hrK1ZJi.png)
 
-_**Cooldown**_
+### _**Cooldown**_
 
 ![](https://i.imgur.com/thGamTx.png)
 
