@@ -2,6 +2,8 @@
 
 In it's current state, holy is weak in M+ but not because we lack healing. Holy lacks utility and most of all damage. That being said, the healing is still superb.
 
+# Build
+
 Recommended build: BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQKkikkIii0IJBFA
 
 ![M+ Build](https://i.imgur.com/iu81u8E.jpg)
