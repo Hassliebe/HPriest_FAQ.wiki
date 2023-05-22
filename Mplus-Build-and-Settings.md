@@ -30,3 +30,7 @@ The CR will try and always maintain stacks of that and never cast Heal without a
 ![](https://i.imgur.com/GxfJG0T.png)
 
 ![](https://i.imgur.com/4zaBcG9.png)
+
+### _**Damage**_
+
+![](https://i.imgur.com/sWNGWqx.png)
