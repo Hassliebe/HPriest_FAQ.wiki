@@ -4,7 +4,7 @@ In it's current state, holy is weak in M+ but not because we lack healing. Holy 
 
 # Build
 
-Recommended build: BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQKkikkIii0IJBFA
+### Recommended build: BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQKkikkIii0IJBFA
 
 ![M+ Build](https://i.imgur.com/iu81u8E.jpg)
 
@@ -14,4 +14,12 @@ The CR will try and always maintain stacks of that and never cast Heal without a
 
 # Settings
 
-TLDR Settings before i explain a little bit about those settings:
+### TLDR Settings before i explain a little bit about those settings:
+
+_**General**_
+
+![](https://i.imgur.com/hrK1ZJi.png)
+
+_**Cooldown**_
+
+![](https://i.imgur.com/thGamTx.png)
