@@ -47,10 +47,16 @@ Important: Keep Serenity > Heal. The rotation *checks* serenity always first but
 
 Group heals here are still set up since if the conditions are met they are still worth using. 
 
+Renew and PW:S are pretty much dead buttons for Holy Priests unless there is literally nothing to press or we need to move and have surplus mana so thats what those settings are for.
+
 ### _**Damage**_
 
 ![](https://i.imgur.com/sWNGWqx.png)
 
+Checking Divine Image here only has an effect if you have the talent but IF you do it uses it on CD to proc Divine Image. That means Chastise is NOT available as a stun just keep that in mind. But its a very decent healing bonus.
+
 ### _**Defensive**_
 
 ![](https://i.imgur.com/cBmxiys.png)
+
+**TUNE THESE TO YOUR OWN NEEDS!!**
