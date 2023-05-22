@@ -25,3 +25,5 @@ _**General**_
 _**Cooldown**_
 
 ![](https://i.imgur.com/thGamTx.png)
+
+## _**Healing**_
