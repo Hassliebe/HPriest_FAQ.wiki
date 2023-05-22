@@ -26,3 +26,5 @@ The CR will try and always maintain stacks of that and never cast Heal without a
 ### _**Healing**_
 
 ![](https://i.imgur.com/8f1qOrc.png)
+![](https://i.imgur.com/GxfJG0T.png)
+![](https://i.imgur.com/4zaBcG9.png)
