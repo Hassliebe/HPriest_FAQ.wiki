@@ -5,9 +5,9 @@ In it's current state, holy is weak in M+ but not because we lack healing. Holy 
 # Build
 
 ### Recommended build: 
-BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQKkikkIii0IJBFA
+BEQAgLWW0w0PLW4I8h9jUYB9zSRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QLJQKkikkIii0IJBFA
 
-![M+ Build](https://i.imgur.com/iu81u8E.jpg)
+![M+ Build](https://i.imgur.com/6QGIBcB.jpg)
 
 Key Talent and a must-have for the build is Lightweaver ![](https://i.imgur.com/vuWiOoI.png)
 
