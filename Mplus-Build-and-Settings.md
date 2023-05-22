@@ -1,1 +1,9 @@
-asd
+**A couple words about Holy Priest in M+ :**
+
+In it's current state, holy is weak in M+ but not because we lack healing. Holy lacks utility and most of all damage. That being said, the healing is still superb.
+
+Recommended build: BEQAAAAAAAAAAAAAAAAAAAAAAQRAAAAAAAoQiUCSCEhQSElkkSAAAAAk0QJJQKkikkIii0IJBFA
+
+![M+ Build](https://i.imgur.com/iu81u8E.jpg)
+
+Key Talent and a must-have for the build is Lightweaver ![](https://i.imgur.com/vuWiOoI.png)
