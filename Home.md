@@ -2,7 +2,5 @@ Welcome to the HPriest_FAQ wiki!
 
 Preface 
 
-M+ Build + Settings
-
-
-Raid Build + Settings
+1. [M+ Build + Settings]
+2. [Raid Build + Settings]
