@@ -19,9 +19,15 @@ The CR will try and always maintain stacks of that and never cast Heal without a
 
 ![](https://i.imgur.com/hrK1ZJi.png)
 
+Self-explanatory 
+
 ### _**Cooldown**_
 
 ![](https://i.imgur.com/thGamTx.png)
+
+![](https://i.imgur.com/kqBgfrD.png)
+
+Cooldowns are always up to you and your group so make sure you turn them on/off depending on what you need.
 
 ### _**Healing**_
 
@@ -34,3 +40,7 @@ The CR will try and always maintain stacks of that and never cast Heal without a
 ### _**Damage**_
 
 ![](https://i.imgur.com/sWNGWqx.png)
+
+### _**Defensive**_
+
+![](https://i.imgur.com/cBmxiys.png)
