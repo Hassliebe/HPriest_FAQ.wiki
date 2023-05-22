@@ -13,3 +13,5 @@ Key Talent and a must-have for the build is Lightweaver ![](https://i.imgur.com/
 The CR will try and always maintain stacks of that and never cast Heal without at least a stack of Lightweaver.
 
 # Settings
+
+TLDR Settings before i explain a little bit about those settings:
